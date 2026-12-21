@@ -1,4 +1,3 @@
-from turtle import title
 from fastapi import FastAPI
 from prometheus_fastapi_instrumentator import Instrumentator
 from app.api import routes_auth, routes_predict

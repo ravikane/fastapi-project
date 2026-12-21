@@ -1,4 +1,3 @@
-from boto3.resources import response
 import logging
 from starlette.middleware.base import BaseHTTPMiddleware
 
